@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Quick Question</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffe6f0;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h2 {
+  color: #ff4d88;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+#yes {
+  background: #ff4d88;
+  color: white;
+}
+
+#no {
+  background: #eee;
+  color: #ff4d88;
+  position: absolute;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Ria, can we be friends on Instagram? 😊</h2>
+  <button id="yes" onclick="openIG()">Yes 💕</button>
+  <button id="no">No 😅</button>
+</div>
+
+<script>
+const noBtn = document.getElementById("no");
+
+function moveNo() {
+  const x = Math.random() * (window.innerWidth - 120);
+  const
